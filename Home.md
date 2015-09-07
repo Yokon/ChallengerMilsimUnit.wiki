@@ -1,1 +1,1 @@
-Welcome to the ChallengerMilsimUnit wiki!
+[Admin GUI -- Future](https://github.com/Yokon/ChallengerMilsimUnit/wiki/Admin-GUI)
